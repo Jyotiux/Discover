@@ -3,7 +3,7 @@ import MapView from "./components/ViewMap.jsx";
 import SpotForm from "./components/SpotForm.jsx";
 
 // Base URL for backend API
-const API_BASE_URL = "https://locallens-fn9b.onrender.com/";
+const API_BASE_URL = "https://locallens-fn9b.onrender.com";
 
 const App = () => {
   // Stores coordinates selected from the map for adding a new spot
